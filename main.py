@@ -1,3 +1,4 @@
+import utils.session
 from urls_extractor import Exractor
 from downloader import Download
 from urls_parser import Parser
